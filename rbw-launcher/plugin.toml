@@ -1,19 +1,19 @@
 id = "vinnyduke/rbw-launcher"
 name = "Bitwarden"
-version = "1.0.0"
-min_noctalia = "5.0.0"
+version = "1.0.1"
 author = "vinnyduke"
 license = "MIT"
 dependencies = []
 tags = ["bitwarden", "rbw", "password", "launcher"]
 icon = "lock"
 description = "Search Bitwarden vault entries via rbw CLI"
+plugin_api = 3
 
 [[launcher_provider]]
 id = "search"
 entry = "launcher.luau"
 glyph = "key"
-prefix = "/rbw"
+prefix = "rbw"
 
 [[launcher_provider.category]]
 label = "Bitwarden"
